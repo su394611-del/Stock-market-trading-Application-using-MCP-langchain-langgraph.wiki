@@ -1,6 +1,6 @@
 # Stock Market Tools · MCP · LangChain · LangGraph
 
-**Engineering wiki for an offline-first, educational stock-market tool-orchestration project.**
+**Engineering wiki for an offline-first,stock-market tool-orchestration project.**
 
 > **Simulation-only.** Prices are static examples, news is synthetic, and buy/sell actions return text without contacting a broker. This project does not execute trades or make investment recommendations.
 
