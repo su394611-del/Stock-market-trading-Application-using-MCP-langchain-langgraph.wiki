@@ -1,1 +1,2 @@
-**Educational simulation only** · No live quotes · No broker orders · [Home](Home) · [Safety](Security-and-Safety)
+**Prodution grade simulation only** · No live quotes · No broker orders · [Home](Home) · [Safety](Security-and-Safety).
+This project is licensed under the Apache License, Version 2.0.© 2026 Sudhanshu Shukla · Licensed under the Apache License, Version 2.0.
