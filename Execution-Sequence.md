@@ -34,7 +34,7 @@ sequenceDiagram
     participant Adapter as MCPAdapter
     participant Stock as Stock MCP server (STDIO)
     participant Graph as LangGraph ReAct / ToolNode
-    participant Model as Demo / ChatOpenAI
+    participant Model as Demo / ChatOpenAI / ChatAnthropic
     User->>CLI: --topic mcp-graph
     CLI->>Adapter: Open configured MCP servers
     Adapter->>Stock: Spawn python stock_market_mcp_server.py

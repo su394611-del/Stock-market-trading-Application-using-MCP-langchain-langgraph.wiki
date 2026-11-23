@@ -4,8 +4,8 @@
 
 | Variable | Required? | Purpose |
 |---|---|---|
-| `OPENAI_API_KEY` | Only with `--live` | ChatOpenAI API access |
-| `ANTHROPIC_API_KEY` | Only with `--live --model claude-…` | Claude models through LangChain Anthropic |
+| `OPENAI_API_KEY` | With `--live` for OpenAI models | ChatOpenAI API access |
+| `ANTHROPIC_API_KEY` | Only with `--live` with a model name starting with `claude` | Claude models through LangChain Anthropic |
 | `TAVILY_API_KEY` | Only with `--topic tavily --live` | Tavily search tool demo |
 
 ### Create local environment file

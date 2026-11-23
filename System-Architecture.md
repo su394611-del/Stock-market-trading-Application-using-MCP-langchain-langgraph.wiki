@@ -10,8 +10,8 @@ flowchart LR
     UI --> Router["run_topic(topic, options)"]
     Router --> Choice{"--live enabled?"}
     Choice -->|No| Demo["DemoToolCallingModel - deterministic rules"]
-    Choice -->|Yes| LLM["ChatOpenAI - optional API call"]
-    LLM -.-> OpenAI["OpenAI API - network and charges"]
+    Choice -->|Yes| LLM["ChatOpenAI or ChatAnthropic"]
+    LLM -.-> Provider["OpenAI or Anthropic API - network and charges"]
     Router --> Local["make_tools - local stock tools"]
     Router --> Graph["LangGraph StateGraph and ToolNode"]
     Router --> Adapter["LangChain MCPAdapter"]
@@ -35,7 +35,7 @@ flowchart LR
 |---|---|---|
 | CLI / notebook | Invoke training topics and print messages | `MCP_Langchain_Langraph_Tools.py`, `.ipynb` |
 | Demo model | Parse known prompts deterministically | `DemoToolCallingModel` |
-| Live model (optional) | Generate actual model tool-call proposals | `langchain_openai.ChatOpenAI` |
+| Live model (optional) | Generate actual model tool-call proposals | `ChatOpenAI` or `ChatAnthropic` |
 | Local tools | Return fixed prices and simulated trades | `make_tools`, `fake_price`, `simulated_trade` |
 | Graph | Route AI messages and tool messages | `build_graph`, `StateGraph`, `ToolNode` |
 | MCP client | Discover server-side tools, invoke async | `langchain.mcp.MCPAdapter` |

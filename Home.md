@@ -1,6 +1,6 @@
 # Stock Market Tools · MCP · LangChain · LangGraph
 
-**Engineering wiki for an offline-first,stock-market tool-orchestration project.**
+**Engineering wiki for an offline-first stock-market tool-orchestration project.**
 
 > **Simulation-only.** Prices are static examples, news is synthetic, and buy/sell actions return text without contacting a broker. This project does not execute trades or make investment recommendations.
 
@@ -11,7 +11,7 @@
 | Entry points | Python CLI and guided Jupyter notebook |
 | Orchestration | LangGraph `MessagesState`, graph variants, `ToolNode`, `tools_condition` |
 | Tools | LangChain `@tool` functions for illustrative prices and trades |
-| Model modes | Deterministic offline `DemoToolCallingModel`; optional `ChatOpenAI` via `--live` |
+| Model modes | Deterministic offline `DemoToolCallingModel`; optional OpenAI or Anthropic via `--live` |
 | MCP | STDIO stock server; optional localhost Streamable HTTP news server |
 | Optional search | Tavily tool-binding demonstration (not an executed search workflow) |
 | Verification | Python self-test and `unittest` suite |
@@ -33,8 +33,8 @@ flowchart LR
     UI --> Router["run_topic(topic, options)"]
     Router --> Choice{"--live enabled?"}
     Choice -->|No| Demo["DemoToolCallingModel - deterministic rules"]
-    Choice -->|Yes| LLM["ChatOpenAI - optional API call"]
-    LLM -.-> OpenAI["OpenAI API - network and charges"]
+    Choice -->|Yes| LLM["ChatOpenAI or ChatAnthropic"]
+    LLM -.-> Provider["OpenAI or Anthropic API - network and charges"]
     Router --> Local["make_tools - local stock tools"]
     Router --> Graph["LangGraph StateGraph and ToolNode"]
     Router --> Adapter["LangChain MCPAdapter"]

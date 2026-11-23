@@ -2,8 +2,8 @@
 
 | Feature | Default offline | `--live` |
 |---|---|---|
-| Model | `DemoToolCallingModel` rule-based logic | `ChatOpenAI` |
-| OpenAI API key | Not needed | Required |
+| Model | `DemoToolCallingModel` rule-based logic | `ChatOpenAI` or `ChatAnthropic` |
+| Model provider API key | Not needed | `OPENAI_API_KEY` by default or `ANTHROPIC_API_KEY` for a model name starting with `claude` |
 | Network cost for model | None | Possible API charges |
 | Price values | Fixed illustrative values | Still fixed illustrative values |
 | Buy/sell | Simulated only | Still simulated only |
@@ -13,7 +13,7 @@
 ## Live setup
 
 1. Copy `.env.example` to `.env` inside your project directory.
-2. Set `OPENAI_API_KEY` locally, without committing the `.env` file.
+2. Set the key for your selected provider locally. For Anthropic, pass `--model` with a Claude model ID starting with `claude`. Keep `.env` out of version control.
 3. Invoke an opted-in live example:
 
 ```powershell

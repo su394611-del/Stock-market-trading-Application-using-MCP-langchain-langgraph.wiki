@@ -4,7 +4,7 @@
 
 - Local demo stock-price and trade tools (simulated).
 - Deterministic offline tool-calling interface.
-- Opt-in ChatOpenAI tool-call proposals.
+- Opt-in OpenAI or Anthropic tool-call proposals.
 - Five LangGraph variants including a ReAct loop.
 - Local STDIO MCP server and optional localhost news server.
 - CLI, Jupyter examples and offline unit tests.

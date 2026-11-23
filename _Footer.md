@@ -1,2 +1,2 @@
-**Prodution grade simulation only** · No live quotes · No broker orders · [Home](Home) · [Safety](Security-and-Safety).
+**Simulation only** · No live quotes · No broker orders · [Home](Home) · [Safety](Security-and-Safety).
 This project is licensed under the [Apache License, Version 2.0](https://github.com/su394611-del/Stock-market-trading-Application-using-MCP-langchain-langgraph/blob/main/License.txt). © 2026 Sudhanshu Shukla.

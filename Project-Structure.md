@@ -26,7 +26,7 @@ The Wiki pages live in the separate Wiki repository (`https://github.com/su39461
 - `fake_price`, `simulated_trade` and `interpret_demo_request`: pure-Python demonstration and validation.
 - `make_tools`: LangChain wrappers around the demo functions.
 - `DemoToolCallingModel`: deterministic `bind_tools` / `invoke` / `ainvoke` offline adapter.
-- `choose_llm`: offline versus optional ChatOpenAI selection.
+- `choose_llm`: offline demo or optional OpenAI/Anthropic model selection.
 - `build_graph`: graph variants and routing.
 - `mcp_connections`, `_run_mcp_client`, `_run_mcp_graph`: MCP adapters and execution.
 - `run_topic` and `main`: CLI orchestration and entry point.

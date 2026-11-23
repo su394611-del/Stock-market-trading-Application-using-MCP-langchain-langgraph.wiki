@@ -13,7 +13,7 @@ flowchart LR
     Quotes --> Output["Printed demo results"]
     News --> Output
     NoBroker --> Output
-    Validate -.->|"only when --live"| API["External OpenAI API"]
+    Validate -.->|"only when --live"| API["OpenAI or Anthropic API"]
     Env["Local .env file (gitignored)"] -.-> API
     block1["NO broker credentials / NO trading orders"]
     block1 -.-> Trade

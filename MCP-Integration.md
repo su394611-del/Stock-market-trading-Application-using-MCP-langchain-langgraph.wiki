@@ -11,7 +11,7 @@ flowchart TB
       Stock --> Data["DEMO_USD_PRICES + simulated_trade"]
       News --> Synthetic["Synthetic news + sentiment"]
     end
-    CLI -.->|"--live and OPENAI_API_KEY"| External["External OpenAI API"]
+    CLI -.->|"--live and provider API key"| External["OpenAI or Anthropic API"]
     CLI -.->|"Tavily binding only, no execution here"| Search["TavilySearch"]
 ```
 
@@ -41,7 +41,7 @@ sequenceDiagram
     participant Adapter as MCPAdapter
     participant Stock as Stock MCP server (STDIO)
     participant Graph as LangGraph ReAct / ToolNode
-    participant Model as Demo / ChatOpenAI
+    participant Model as Demo / ChatOpenAI / ChatAnthropic
     User->>CLI: --topic mcp-graph
     CLI->>Adapter: Open configured MCP servers
     Adapter->>Stock: Spawn python stock_market_mcp_server.py

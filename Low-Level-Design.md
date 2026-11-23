@@ -68,7 +68,7 @@ classDiagram
 | `interpret_demo_request` | text, tool names | list of call dictionaries | Simple regex; prefixed MCP tool names supported |
 | `DemoToolCallingModel.invoke` | messages | `AIMessage` | Tool-call selection or demo response |
 | `make_tools` | none | three LangChain tools | Wraps stock price/buy/sell examples |
-| `choose_llm` | `live`, `model_name` | demo or ChatOpenAI | Requires API key when live |
+| `choose_llm` | `live`, `model_name` | demo, ChatOpenAI or ChatAnthropic | Requires API key when live |
 | `build_graph` | model, tools, variant | compiled graph | Adds agent, manual/prebuilt tool nodes and edges |
 | `mcp_connections` | include-news flag | MCP config dictionary | Local STDIO, optional localhost HTTP server |
 | `_run_mcp_graph` | model, include-news, react | graph result | MCP tool discovery + async graph invocation |
