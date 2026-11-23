@@ -21,7 +21,7 @@ flowchart TB
 
 ### Optional HTTP news server
 
-`news_mcp_server.py` exposes `market_news` and `market_sentiment` over the **local** endpoint `http://127.0.0.1:8000/mcp`. Start it separately when passing `--include-news`.
+`news_mcp_server.py` exposes `market_news` and `market_sentiment` over the **local** endpoint `http://127.0.0.1:8000/mcp`. Start it separately when passing `--include-news`. The CLI exits if either requested news tool is unavailable. Both servers return validation errors with the reason in the tool response.
 
 ```powershell
 # First terminal

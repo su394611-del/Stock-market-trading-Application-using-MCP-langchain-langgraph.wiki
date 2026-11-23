@@ -9,7 +9,7 @@ stock_market_mcp_server.py            # STDIO stock MCP server
 news_mcp_server.py                    # Local HTTP news MCP server
 requirements.txt                      # Declared dependencies
 run_windows.cmd                       # Windows launcher
-test.py                               # Unit tests (9)
+test.py                               # Unit tests and graph error regression checks
 .env.example                          # Placeholder API-key names, no secrets
 .gitignore                            # Keeps .env, virtual environments and caches out of Git
 README.md, License.txt                # Documentation and Apache 2.0 license

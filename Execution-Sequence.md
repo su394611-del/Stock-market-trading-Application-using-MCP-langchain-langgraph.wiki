@@ -57,7 +57,7 @@ sequenceDiagram
 1. A human prompt is placed in `MessagesState`.
 2. The bound offline demo model or live model returns an `AIMessage`.
 3. `tools_condition` chooses tool execution if calls are present.
-4. Tool execution produces `ToolMessage` objects.
+4. Tool execution produces `ToolMessage` objects. Expected validation failures carry `status="error"`. The demo model summarizes the latest batch and labels failures explicitly.
 5. Prebuilt graphs end after the tools; the ReAct graph returns to the agent for another model step.
 6. The CLI prints messages and tool-call metadata; no order is submitted to a broker.
 

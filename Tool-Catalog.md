@@ -23,7 +23,7 @@ The adapter may prefix discovered names (`stock_stock_price`, `news_market_news`
 
 - Simulated trade `action` must be `buy` or `sell`.
 - Company name must be nonempty.
-- Quantity must be a strictly positive integer (boolean quantities rejected).
+- Quantity must be a strictly positive integer. Local LangChain tools and the MCP stock server reject booleans and non-integer values.
 - No money, credentials, portfolio or orders are transferred.
 
 Read [Security and Safety](Security-and-Safety) before extending with real financial integrations.

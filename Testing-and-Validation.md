@@ -3,7 +3,7 @@
 ## Tests included in the uploaded source
 
 - `python MCP_Langchain_Langraph_Tools.py --self-test`: checks sample prices, simulated trades, regex parsing, source-file presence.
-- `python -m unittest discover -v`: nine unit tests in `test.py` for deterministic tools, validation and prefix handling.
+- `python -m unittest discover -v`: checks in `test.py` for deterministic tools, input validation, MCP prefixes and graph error handling.
 
 ```powershell
 python MCP_Langchain_Langraph_Tools.py --self-test
@@ -13,7 +13,7 @@ python -m py_compile MCP_Langchain_Langraph_Tools.py stock_market_mcp_server.py 
 
 ## Offline integration check
 
-Install `requirements.txt` into the environment that runs the CLI. The built-in checks, nine unit tests, and the default offline run below passed with LangChain and MCP installed in the same virtual environment. The offline run exercised local STDIO tool discovery and calls. Live OpenAI, Anthropic, and Tavily requests require separate verification.
+Install `requirements.txt` into the environment that runs the CLI. The built-in checks, 13 unit tests, and the offline run below passed with LangChain and MCP installed in the same virtual environment. The offline run exercised local STDIO tool discovery and calls. Live OpenAI, Anthropic, and Tavily requests require separate verification.
 
 ```powershell
 python MCP_Langchain_Langraph_Tools.py --topic all --graph-mermaid
