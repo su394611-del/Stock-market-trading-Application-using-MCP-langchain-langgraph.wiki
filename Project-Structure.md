@@ -1,33 +1,25 @@
 # Project Structure and Source Map
 
-The archive supplies these **original** project files, preserved unchanged in the repository package:
+The repository contains:
 
 ```text
 MCP_Langchain_Langraph_Tools.py       # CLI, tools, model selection, LangGraph and MCP client
 MCP_Langchain_Langraph_Tools.ipynb    # 34-cell guided workbook
-stock_market_mcp_server.py           # STDIO stock MCP server
-news_mcp_server.py                   # Local HTTP news MCP server
-requirements.txt                     # Declared dependencies
-run_windows.cmd                      # Windows launcher from source archive
-test.py                              # Unit tests
-README.md                            # Source README (unaltered)
+stock_market_mcp_server.py            # STDIO stock MCP server
+news_mcp_server.py                    # Local HTTP news MCP server
+requirements.txt                      # Declared dependencies
+run_windows.cmd                       # Windows launcher
+test.py                               # Unit tests (9)
+.env.example                          # Placeholder API-key names, no secrets
+.gitignore                            # Keeps .env, virtual environments and caches out of Git
+README.md, License.txt                # Documentation and Apache 2.0 license
+index.html, assets/                   # Project website (GitHub Pages)
+lab/agent-lab.html                    # Interactive Agent Lab page
+lab/run_agent_lab.py                  # Regenerates lab/agent-lab-data.json
+robots.txt, sitemap.xml               # Crawler files for the project site
 ```
 
-Added by this **documentation-only** package:
-
-```text
-wiki/                                # GitHub Wiki Markdown pages
-  Home.md
-  System-Architecture.md
-  Low-Level-Design.md
-  _Sidebar.md
-  ...
-docs/mermaid/                        # Standalone editable .mmd diagrams
-scripts/publish-wiki.ps1             # Optional prompted Wiki publish helper
-.env.example                         # Placeholder API-key names, no secrets
-.gitignore                           # Ignore local keys, environments and caches
-GITHUB_PUBLISHING.md                 # Step-by-step publishing guidance
-```
+The Wiki pages live in the separate Wiki repository (`https://github.com/su394611-del/Stock-market-trading-Application-using-MCP-langchain-langgraph.wiki.git`).
 
 ## Main implementation boundaries
 

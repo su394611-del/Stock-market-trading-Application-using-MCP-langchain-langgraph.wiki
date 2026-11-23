@@ -5,7 +5,7 @@
 ## Main source repository
 
 1. Create an empty GitHub repository.
-2. Extract the complete repository ZIP and open the extracted `Stock-Market-Trading-MCP-LangChain-LangGraph` folder.
+2. Open the project folder in PowerShell.
 3. Make sure `.env` and other credentials are absent.
 4. Commit and push from that folder:
 
@@ -24,21 +24,23 @@ If the remote already has commits, **do not force-push**; first pull/reconcile t
 
 1. Open the main repository in GitHub → **Settings → General → Features → Wikis** and enable it if necessary.
 2. Open **Wiki** and save a first page named `Home` to initialize its Git repo.
-3. Run the included, confirmation-gated helper:
+3. Clone the Wiki repository, copy your `.md` pages into it, then commit and push:
 
 ```powershell
-.\scripts\publish-wiki.ps1 -Owner OWNER -Repository REPO
+git clone https://github.com/OWNER/REPO.wiki.git
+cd REPO.wiki
+# copy the .md pages here
+git add .
+git commit -m "Update wiki pages"
+git push
 ```
 
-Or clone `https://github.com/OWNER/REPO.wiki.git`, copy the contents of the `wiki` folder into it, commit and push.
-
-The `wiki/` files are mirrored in the complete ZIP for convenience, but they need to be committed to the separate Wiki Git repository to appear under the Wiki tab.
+Wiki pages must be committed to this separate Wiki repository to appear under the Wiki tab; `.md` files in the main repository are not published as Wiki pages.
 
 ## Mermaid diagrams
 
 - The Wiki pages already embed Mermaid fenced code blocks; GitHub renders them when supported.
-- Editable standalone `.mmd` sources are under `docs/mermaid/`.
-- Do not upload the `.mmd` files alone and expect the Wiki to automatically embed them; the `.md` pages provide the rendered views.
+- Mermaid diagrams must be written inside the `.md` pages; standalone `.mmd` files are not embedded automatically.
 
 ---
 
