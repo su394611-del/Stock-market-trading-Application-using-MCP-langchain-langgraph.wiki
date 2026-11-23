@@ -17,6 +17,8 @@ py -3.12 -m venv .venv
 
 If the Python launcher is unavailable, use your installed Python 3.12 executable instead. From a Conda environment, `python -m pip install -r requirements.txt` also works.
 
+Use `.\.venv\Scripts\python.exe` in place of `python` on Windows, or run `.\.venv\Scripts\Activate.ps1` first. Use the same environment in the terminal that starts the news server.
+
 ## Smoke test without installing dependencies
 
 ```powershell

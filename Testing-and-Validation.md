@@ -11,9 +11,13 @@ python -m unittest discover -v
 python -m py_compile MCP_Langchain_Langraph_Tools.py stock_market_mcp_server.py news_mcp_server.py test.py
 ```
 
-## Validation scope of the documentation package
+## Offline integration check
 
-The package build ran the built-in standard-library self-test and the nine `unittest` cases and checked archive integrity and original-file hashes. It did **not** validate actual OpenAI/Tavily requests, installed LangChain/MCP SDK compatibility, MCP handshakes, or real network connectivity.
+Install `requirements.txt` into the environment that runs the CLI. The built-in checks, nine unit tests, and the default offline run below passed with LangChain and MCP installed in the same virtual environment. The offline run exercised local STDIO tool discovery and calls. Live OpenAI, Anthropic, and Tavily requests require separate verification.
+
+```powershell
+python MCP_Langchain_Langraph_Tools.py --topic all --graph-mermaid
+```
 
 ## Suggested integration tests
 
